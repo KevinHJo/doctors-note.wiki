@@ -4,7 +4,7 @@ Doctors Note is a patient database application for medical professionals to keep
   - Fluid and seamless UI:
     - Simple attractive user interface that is well organized and presents information in concise sections.
   - Ease-of-use and quick shortcuts to save time for doctors:
-    - Pre-fill basic patient information for existing patients.
+    - Pre-fill basic information for existing patients.
   - Conveniently view dated patient notes from recent visits on one page:
     - Access patient notes from previous visits while creating a note for a new visit.
   - Have patient login portals:
