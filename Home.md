@@ -4,7 +4,7 @@ Welcome to the Doctors Note wiki!
 
 Not yet deployed.
 
-* [Background and Overview]
+* [Background and Overview](background-and-overview)
 * [Functionality and MVP]
 * [Technologies and Technical Challenges]
 * [Group Members and Work Breakdown]
