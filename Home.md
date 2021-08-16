@@ -5,7 +5,7 @@ Welcome to the Doctors Note wiki!
 Not yet deployed.
 
 * [Background and Overview](background-and-overview)
-* [Functionality and MVP]
-* [Technologies and Technical Challenges]
-* [Group Members and Work Breakdown]
+* [Functionality and MVP](functionality-and-mvp)
+* [Technologies and Technical Challenges](technologies-and-technical-challenges)
+* [Group Members and Work Breakdown](group-members-and-work-breakdown)
 
