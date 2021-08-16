@@ -3,6 +3,6 @@
 ### Backend: 
 + Node -
 + Express -
-+ MongoDB - 
++ MongoDB - Utilized as the application's database
 
 ### Frontend: React with Redux
