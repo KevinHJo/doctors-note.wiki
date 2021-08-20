@@ -12,4 +12,4 @@
   - **Create** ``Visits`` (Notes)
   - **Create** Visit form for creation and updating
   - **Create** Visits Index (``Patient Show``)
-  - **Implement** ICD-11 and TinyMCE APIs for further functionality (See [Technologies]())
+  - **Implement** ICD-11 and TinyMCE APIs for further functionality (See [Technologies](technologies-and-technical-challenges))
