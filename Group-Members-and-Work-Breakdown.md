@@ -6,7 +6,10 @@
   - **Style** ``Charts`` view
 ### [Joseph Kim](https://github.com/jkjoeeekim):
   - **Create** ``User Auth`` pathways (front and backend)
-  - **Create** and **Style** session forms
+  - **Create** session forms
+  - **Style** All pages
 ### [Kevin Jo](https://github.com/KevinHJo):
-  - **Create** and **Style** ``Visits`` (Notes)
-  - **Create** and **Style** Visits Index (``Patient Show``)
+  - **Create** ``Visits`` (Notes)
+  - **Create** Visit form for creation and updating
+  - **Create** Visits Index (``Patient Show``)
+  - **Implement** ICD-11 and TinyMCE APIs for further functionality (See [Technologies]())
