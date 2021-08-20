@@ -3,10 +3,13 @@
 ### [Ezekiel Yu](https://github.com/cellozeke):
   - **Create** ``Charts`` MongoDB model and backend routes
   - **Create** ``Charts`` frontend routes
-  - **Style** ``Charts`` view
+  - **Create** ``Charts Index`` component to display all patients belonging to a logged in user
+  - **Create** Chart form for creation and updating patient information
 ### [Joseph Kim](https://github.com/jkjoeeekim):
   - **Create** ``User Auth`` pathways (front and backend)
-  - **Create** session forms
+  - **Create** Session Forms
+  - **Create** Patient Portal
+  - **Create** Landing pages for both doctors and patients 
   - **Style** All pages
 ### [Kevin Jo](https://github.com/KevinHJo):
   - **Create** ``Visits`` (Notes)
